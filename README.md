@@ -1,5 +1,5 @@
 ## Hi there 👋
-<h1>Hi, I'm Jordan, an <a https://www.linkedin.com/in/jordan-blue-a23935327/>I'm starting in IT focused on helpdesk and learning more everyday  </a>☺</h1>
+<h1>Hi, I'm Jordan, and <a https://www.linkedin.com/in/jordan-blue-a23935327/>I'm starting in IT focused on helpdesk and learning more everyday  </a>☺</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
